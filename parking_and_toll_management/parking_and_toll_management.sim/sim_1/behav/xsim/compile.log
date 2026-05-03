@@ -1,0 +1,48 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/CLA_Adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CLA_Adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/JK.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module JK
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/Multiplier.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Multiplier
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/SevenSegDisplay.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module SevenSegDisplay
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/Shifter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Shifter
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/alu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/clock_divider.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module clock_divider
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/control_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/fsm_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsm_control
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/input_handler.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module input_handler
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/ir_edge_detect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ir_edge_detect
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/led_driver.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module led_driver
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mul
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/mux_display.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_display
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/output_handler.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module output_handler
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/processor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module processor
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/register_file.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register_file
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/slot_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module slot_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/slot_synchronizer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module slot_synchronizer
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/toll_rom.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module toll_rom
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sources_1/new/top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/CSE 4-2/Lab/DSD/parking_and_toll_management/parking_and_toll_management.srcs/sim_1/new/parking_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module parking_tb
